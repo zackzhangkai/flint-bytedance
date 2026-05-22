@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByteDance Analysis - flint</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .slide {
+            display: none;
+            height: 100vh;
+            width: 100vw;
+            padding: 4rem;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .slide.active {
+            display: flex;
+        }
+        .nav-btn {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            border: none;
+            padding: 1rem 1.5rem;
+            font-size: 1.5rem;
+            cursor: pointer;
+            border-radius: 0.5rem;
+            z-index: 100;
+        }
+        .prev { left: 2rem; }
+        .next { right: 2rem; }
+        .indicators {
+            position: fixed;
+            bottom: 4rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 0.75rem;
+            z-index: 100;
+        }
+        .indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(0,0,0,0.3);
+            cursor: pointer;
+        }
+        .indicator.active {
+            background: #2563eb;
+        }
+        footer {
+            position: fixed;
+            bottom: 1rem;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 0.875rem;
+            color: #6b7280;
+            padding: 0 2rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+    <!-- Slides -->
+    <div class="slide active bg-gradient-to-br from-blue-600 to-indigo-700 text-white">
+        <h1 class="text-6xl font-bold mb-6">ByteDance Analysis</h1>
+        <p class="text-2xl mb-12">Product Portfolio & Commercial Landscape</p>
+        <div class="text-lg opacity-80">
+            <p>Test Profile - Rook</p>
+            <p>Codename: flint</p>
+        </div>
+    </div>
+
+    <div class="slide bg-white">
+        <h2 class="text-4xl font-bold mb-10 text-gray-800">Company Overview</h2>
+        <ul class="text-xl space-y-6 max-w-3xl">
+            <li class="flex items-start gap-3">
+                <span class="text-blue-600 font-bold">•</span>
+                Founded in 2012, headquartered in Beijing
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-blue-600 font-bold">•</span>
+                150,000 employees worldwide (2024)
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-blue-600 font-bold">•</span>
+                1.9 billion total monthly active users across all products
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-blue-600 font-bold">•</span>
+                $300 billion private market valuation (2025)
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-blue-600 font-bold">•</span>
+                Operations in 150+ global markets
+            </li>
+        </ul>
+    </div>
+
+    <div class="slide bg-gray-50">
+        <h2 class="text-4xl font-bold mb-10 text-gray-800">Product Matrix</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl">
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-semibold mb-4 text-blue-600">Content Platforms</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li>Douyin (China short video)</li>
+                    <li>TikTok (Global short video)</li>
+                    <li>Toutiao (News & information)</li>
+                    <li>Xigua Video (Long-form video)</li>
+                </ul>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-semibold mb-4 text-green-600">Enterprise & Cloud</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li>Feishu (Collaboration suite)</li>
+                    <li>Volcano Engine (Cloud services)</li>
+                </ul>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-semibold mb-4 text-purple-600">Emerging Businesses</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li>PICO (VR hardware & content)</li>
+                    <li>Nuverse (Game publishing)</li>
+                    <li>Douyin E-commerce / TikTok Shop</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide bg-white">
+        <h2 class="text-4xl font-bold mb-10 text-gray-800">Core Product: Douyin & TikTok</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl">
+            <div>
+                <h3 class="text-2xl font-semibold mb-6 text-gray-700">User Metrics</h3>
+                <ul class="space-y-4 text-lg">
+                    <li>1.9 billion combined MAUs (Q4 2024)</li>
+                    <li>95 minutes average daily time spent per user</li>
+                    <li>57% of China's short video market share</li>
+                    <li>47% of the global short video market share</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-6 text-gray-700">Revenue</h3>
+                <p class="text-5xl font-bold text-blue-600 mb-4">$120B</p>
+                <p class="text-lg text-gray-600">Total 2024 revenue from Douyin & TikTok ecosystem</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide bg-gray-50">
+        <h2 class="text-4xl font-bold mb-10 text-gray-800">Emerging Business Layout</h2>
+        <div class="space-y-8 max-w-4xl">
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-semibold mb-3 text-orange-600">E-Commerce</h3>
+                <p class="text-lg">$450B 2024 GMV (42% YoY growth) across Douyin E-commerce and TikTok Shop</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-semibold mb-3 text-teal-600">Volcano Engine Cloud</h3>
+                <p class="text-lg">$4.8B 2024 revenue (65% YoY growth), holding 4.5% of China's cloud infrastructure market</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-semibold mb-3 text-violet-600">PICO VR</h3>
+                <p class="text-lg">58% of China's VR market share, generating $1.2B in 2024 revenue</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide bg-white">
+        <h2 class="text-4xl font-bold mb-10 text-gray-800">Commercial Scale & Financials</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl">
+            <div>
+                <h3 class="text-2xl font-semibold mb-6">2024 Full Year Results</h3>
+                <ul class="space-y-4 text-lg">
+                    <li>Total Revenue: <span class="font-bold text-blue-600">$155B</span> (30% YoY growth)</li>
+                    <li>Net Profit: <span class="font-bold text-green-600">$35B</span> (48% YoY growth)</li>
+                    <li>Valuation: <span class="font-bold text-purple-600">$300B</span> (2025 private market)</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-6">Revenue Breakdown</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-32 bg-gray-200 rounded-full h-4">
+                            <div class="bg-blue-600 h-4 rounded-full" style="width: 68%"></div>
+                        </div>
+                        <span>68% Advertising</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-32 bg-gray-200 rounded-full h-4">
+                            <div class="bg-green-600 h-4 rounded-full" style="width: 21%"></div>
+                        </div>
+                        <span>21% E-commerce Fees</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-32 bg-gray-200 rounded-full h-4">
+                            <div class="bg-purple-600 h-4 rounded-full" style="width: 11%"></div>
+                        </div>
+                        <span>11% Other (Cloud, VR, Games)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide bg-gray-50">
+        <h2 class="text-4xl font-bold mb-10 text-gray-800">Competitive Landscape</h2>
+        <div class="max-w-5xl">
+            <h3 class="text-2xl font-semibold mb-6">2024 Revenue Comparison (USD)</h3>
+            <div class="space-y-4 mb-10">
+                <div class="bg-white p-4 rounded-lg shadow-sm flex justify-between items-center">
+                    <span class="font-semibold">ByteDance</span>
+                    <span class="text-xl font-bold">$155B</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex justify-between items-center">
+                    <span class="font-semibold">Meta</span>
+                    <span class="text-xl font-bold">$155B</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex justify-between items-center">
+                    <span class="font-semibold">Alibaba</span>
+                    <span class="text-xl font-bold">$125B</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex justify-between items-center">
+                    <span class="font-semibold">Tencent</span>
+                    <span class="text-xl font-bold">$97B</span>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-5 rounded-lg shadow-sm">
+                    <h4 class="font-semibold mb-2">China E-commerce Market Share</h4>
+                    <p>ByteDance: 15% | Alibaba: 42% | PDD: 19%</p>
+                </div>
+                <div class="bg-white p-5 rounded-lg shadow-sm">
+                    <h4 class="font-semibold mb-2">Global Short Video Market Share</h4>
+                    <p>ByteDance: 47% | Instagram Reels: 22%</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide bg-gradient-to-br from-gray-800 to-gray-900 text-white">
+        <h2 class="text-4xl font-bold mb-10">Summary & Outlook</h2>
+        <ul class="text-xl space-y-6 max-w-3xl">
+            <li class="flex items-start gap-3">
+                <span class="text-blue-400 font-bold">•</span>
+                Continued rapid growth in e-commerce and cloud services
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-blue-400 font-bold">•</span>
+                Global expansion of TikTok Shop as key revenue driver
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-blue-400 font-bold">•</span>
+                Strategic investment in VR/AR and AI technologies
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-blue-400 font-bold">•</span>
+                Intensifying competition with Tencent, Alibaba, and Meta across key segments
+            </li>
+        </ul>
+    </div>
+
+    <!-- Navigation -->
+    <button class="nav-btn prev" onclick="changeSlide(-1)">‹</button>
+    <button class="nav-btn next" onclick="changeSlide(1)">›</button>
+
+    <!-- Indicators -->
+    <div class="indicators" id="indicators"></div>
+
+    <!-- Footer -->
+    <footer>
+        Sources: The Information, Bloomberg, IDC, Canalys, Data.ai, eMarketer | Test Profile - Rook, Codename: flint
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const indicatorsContainer = document.getElementById('indicators');
+
+        // Create indicators
+        slides.forEach((_, index) => {
+            const indicator = document.createElement('div');
+            indicator.className = 'indicator' + (index === 0 ? ' active' : '');
+            indicator.onclick = () => goToSlide(index);
+            indicatorsContainer.appendChild(indicator);
+        });
+
+        const indicators = document.querySelectorAll('.indicator');
+
+        function showSlide(index) {
+            slides[currentSlide].classList.remove('active');
+            indicators[currentSlide].classList.remove('active');
+            currentSlide = (index + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+            indicators[currentSlide].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            showSlide(currentSlide + direction);
+        }
+
+        function goToSlide(index) {
+            showSlide(index);
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') changeSlide(-1);
+            if (e.key === 'ArrowRight') changeSlide(1);
+        });
+    </script>
+</body>
+</html>
